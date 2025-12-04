@@ -61,8 +61,8 @@ My goal: **Learn → Build → Publish → Sell / Share**, creating value for th
 ## Contact Me
 
 - 🌐 Website: [https://jamilsoft.com.ng](https://jamilsoft.com.ng)  
-- ✉️ Email: [your-email@example.com]  
-- 💬 LinkedIn: [Muhammad Jamil](https://linkedin.com/in/muhammad-jamil)  
+- ✉️ Email: [myakububauchi@gmail.com]  
+- 💬 LinkedIn: [Muhammad Jamil](https://linkedin.com/in/myakububauchi)  
 
 ---
 
