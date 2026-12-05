@@ -1,7 +1,10 @@
 # Muhammad Jamil
 
-**Founder & Software Developer at Jamilsoft Technologies**  
-Building practical software, intelligent developer tools, and connected digital platforms.
+**Software Developer · Founder of Jamilsoft Technologies**
+
+I enjoy understanding how things work, solving practical problems, and turning ideas into software people can actually use.
+
+My work sits at the intersection of software engineering, product development, and applied technology. I build, maintain, and improve digital products, while exploring how intelligent systems can make the work of creating and using software more effective.
 
 [![Website](https://img.shields.io/badge/Website-jamilsoft.com.ng-1769AA?style=flat-square)](https://jamilsoft.com.ng)
 [![GitHub](https://img.shields.io/badge/GitHub-jamilsoft--bot-181717?style=flat-square&logo=github)](https://github.com/jamilsoft-bot)
@@ -9,58 +12,65 @@ Building practical software, intelligent developer tools, and connected digital 
 
 ---
 
-## About
+## A little about my work
 
-I am a Nigerian software developer and the founder of **Jamilsoft Technologies**. My work focuses on designing, building, and improving software systems that solve practical problems and create long-term value.
+I am the founder of **Jamilsoft Technologies**, a software business focused on development, consulting, maintenance, and building useful digital products.
 
-I work across application development, backend systems, automation, data-driven solutions, and AI-assisted software engineering. I care about more than shipping features: I focus on maintainable architecture, useful products, clear engineering processes, and systems that can evolve.
+I approach engineering as both a technical discipline and a way of thinking. I like to understand the problem before reaching for a solution, question assumptions, and make decisions that can be explained and tested.
 
-## Current Focus
+I am particularly interested in the space between individual applications and larger systems: how products communicate, how knowledge is organised, how workflows can be improved, and how intelligent tools can support people without taking away their control.
 
-- **Jamilsoft Studio** — an AI-assisted development environment and internal engineering workspace for building, understanding, and maintaining software.
-- **JamilX** — the technical foundation for shared capabilities and integration across the Jamilsoft ecosystem.
-- **KamalERP** — school management software covering academic and administrative workflows.
-- **SmartAds** — a digital advertising platform.
-- **Jamilpay** — digital payment and value-added services.
-- **Faculty of Human Systems (FHS)** — a platform exploring structured learning and human systems.
+## What I am working towards
 
-## Engineering Interests
+My broader goal is to build a durable technology company with products and engineering capabilities that reinforce one another. Some of the areas I currently work on include:
 
-- Software architecture and full-stack application development
-- AI-assisted coding, agent orchestration, and retrieval systems
-- Developer tooling and engineering workflow automation
-- Database design, API development, and system integration
-- Business software and digital platform development
-- Technical education, documentation, and knowledge systems
+- **Jamilsoft Studio** — an AI-driven software engineering environment designed to help developers understand projects, work with code, and manage engineering tasks.
+- **KamalERP** — school management software for academic and administrative operations.
+- **Interexa** — an intelligent platform exploring how people, knowledge, entities, and opportunities can connect through actionable interests.
+- **Amelio** — an AI assistant initiative focused on useful, clear, and professional interactions.
+- **JamilX** — a PHP framework for building SaaS applications.
+- **Jamilpay, SmartAds, and FHS** — products and initiatives within the wider Jamilsoft Technologies portfolio.
 
-## Technologies
+These projects have different purposes and stages of development. I share them here as areas of work, not as a claim that every project is complete or publicly available.
 
-**Languages & Runtime**  
-JavaScript · TypeScript · PHP · Python · SQL · HTML · CSS
+## Engineering interests
 
-**Application Development**  
-Node.js · Electron · React · Web applications · REST APIs
+- Software architecture and full-stack development
+- Backend engineering, APIs, and database design
+- AI assistants, applied machine learning, and retrieval systems
+- Developer experience, tooling, and workflow automation
+- Business applications and connected digital platforms
+- Technical writing, research, and knowledge organisation
 
-**Data & Infrastructure**  
-MySQL · SQLite · Git · GitHub · XAMPP
+## Technologies I work with
 
-I select technologies based on the problem, deployment environment, maintainability, and practical constraints.
+**Languages:** JavaScript · TypeScript · PHP · Python · SQL · HTML · CSS
 
-## How I Build
+**Application development:** Node.js · Electron · React · Web applications · REST APIs
 
-- **Understand the problem** before choosing an implementation.
-- **Prefer evidence over assumptions** in debugging and technical decisions.
-- **Build incrementally**, verify changes, and keep documentation aligned with the code.
-- **Design for maintainability** rather than short-lived demonstrations.
-- **Connect products into systems** where shared infrastructure creates real value.
+**Data and tools:** MySQL · SQLite · Git · GitHub
+
+I choose tools according to the problem, the operating environment, and the needs of the people who will maintain and use the result. A technology is useful when it helps deliver a dependable solution—not simply because it is fashionable.
+
+## How I approach engineering
+
+- **Understand first.** Clarify the real need and constraints before designing a solution.
+- **Think critically.** Separate evidence from assumptions, and remain open to being wrong.
+- **Build with intention.** Prefer maintainable systems over quick demonstrations that are difficult to extend.
+- **Verify the work.** Test changes and use observable results to guide decisions.
+- **Respect the user.** Build software that is understandable, practical, and gives people appropriate control.
+- **Keep learning.** Treat research, experimentation, and feedback as part of the engineering process.
+
+## Beyond the code
+
+I am interested in philosophy, psychology, logic, and the ways people understand and interact with complex systems. These interests influence the questions I ask as a developer: not only whether something works, but why it should exist and whether it genuinely helps.
 
 ## Connect
 
-- Website: [jamilsoft.com.ng](https://jamilsoft.com.ng)
-- GitHub: [@jamilsoft-bot](https://github.com/jamilsoft-bot)
-- LinkedIn: [Muhammad Jamil](https://linkedin.com/in/myakububauchi)
-- Email: [myakububau@gmail.com](mailto:myakububau@gmail.com)
+- **Website:** [Jamilsoft Technologies](https://jamilsoft.com.ng)
+- **GitHub:** [@jamilsoft-bot](https://github.com/jamilsoft-bot)
+- **LinkedIn:** [Muhammad Jamil](https://linkedin.com/in/myakububauchi)
 
 ---
 
-> Building software, systems, and tools that turn ideas into useful capabilities.
+*I build with curiosity, reason with evidence, and aim to create technology with lasting practical value.*
